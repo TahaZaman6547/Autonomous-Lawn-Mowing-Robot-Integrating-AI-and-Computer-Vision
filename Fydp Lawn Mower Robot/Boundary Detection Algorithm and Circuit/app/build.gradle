@@ -1,0 +1,41 @@
+apply plugin: 'com.android.application'
+
+android {
+	useLibrary 'org.apache.http.legacy'
+	compileSdkVersion 33
+	
+	defaultConfig {
+		applicationId "com.fypdeveloper.harvestingRobot"
+		minSdkVersion 23
+		targetSdkVersion 33
+		versionCode 3
+		versionName "1.8"
+	}
+	buildTypes {
+		release {
+			minifyEnabled false
+			proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+		}
+	}
+}
+
+buildscript {
+	repositories {
+		google()
+		mavenCentral()
+	}
+}
+
+allprojects {
+	repositories {
+		google()
+		mavenCentral()
+	}
+}
+
+dependencies {
+	implementation fileTree(dir: 'libs', include: ['*.jar'])
+	implementation 'com.github.bumptech.glide:glide:3.7.0'
+	implementation 'com.google.code.gson:gson:2.8.0'
+	implementation 'com.squareup.okhttp3:okhttp:3.9.1'
+}

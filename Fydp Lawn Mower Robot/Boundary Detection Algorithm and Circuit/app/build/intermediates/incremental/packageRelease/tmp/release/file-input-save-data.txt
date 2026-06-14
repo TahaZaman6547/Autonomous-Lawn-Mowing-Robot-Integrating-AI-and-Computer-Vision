@@ -1,0 +1,7 @@
+#Internal package file, do not edit.
+#Sun Sep 01 15:14:58 PKT 2024
+0.baseType=DIRECTORY
+0.base=D\:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\out
+0.path=classes.dex
+0.set=DEX
+count=1

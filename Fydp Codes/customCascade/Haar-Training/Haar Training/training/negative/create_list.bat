@@ -1,0 +1,1 @@
+dir /b *.png >bg.txt

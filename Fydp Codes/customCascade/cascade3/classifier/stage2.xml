@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<stage2>
+  <maxWeakCount>10</maxWeakCount>
+  <stageThreshold>-1.0958834886550903e+00</stageThreshold>
+  <weakClassifiers>
+    <_>
+      <internalNodes>
+        0 -1 118855 4.3473700061440468e-03</internalNodes>
+      <leafValues>
+        -3.8181817531585693e-01 4.6666666865348816e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 90354 -1.3762950897216797e-01</internalNodes>
+      <leafValues>
+        8.3370149135589600e-01 -1.8679223954677582e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 131055 -6.0796011239290237e-03</internalNodes>
+      <leafValues>
+        5.4736357927322388e-01 -2.7521106600761414e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 155364 -2.8960288036614656e-03</internalNodes>
+      <leafValues>
+        -4.5952203869819641e-01 3.6006760597229004e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 128026 -6.3038733787834644e-04</internalNodes>
+      <leafValues>
+        3.9170739054679871e-01 -3.9116775989532471e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 46607 -1.6399424057453871e-03</internalNodes>
+      <leafValues>
+        -7.3493099212646484e-01 2.4858021736145020e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 98652 -1.8372669001109898e-04</internalNodes>
+      <leafValues>
+        -6.4837265014648438e-01 1.9898366928100586e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 80696 6.4728240249678493e-04</internalNodes>
+      <leafValues>
+        1.9183778762817383e-01 -7.9890155792236328e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 110591 -1.0429527610540390e-03</internalNodes>
+      <leafValues>
+        8.7160426378250122e-01 -2.3201961815357208e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 155023 2.2732750221621245e-04</internalNodes>
+      <leafValues>
+        2.6986992359161377e-01 -6.2834393978118896e-01</leafValues></_></weakClassifiers></stage2>
+</opencv_storage>

@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<stage3>
+  <maxWeakCount>10</maxWeakCount>
+  <stageThreshold>-8.6543005704879761e-01</stageThreshold>
+  <weakClassifiers>
+    <_>
+      <internalNodes>
+        0 -1 80591 1.8021028488874435e-02</internalNodes>
+      <leafValues>
+        -2.1824103593826294e-01 7.2043013572692871e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 35908 1.1665235273540020e-02</internalNodes>
+      <leafValues>
+        -1.4037682116031647e-01 7.6638245582580566e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 138209 1.3528154231607914e-03</internalNodes>
+      <leafValues>
+        -2.2418199479579926e-01 5.5993950366973877e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 23596 -5.8826645836234093e-03</internalNodes>
+      <leafValues>
+        6.0681176185607910e-01 -2.9329785704612732e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 15368 -1.4248004299588501e-04</internalNodes>
+      <leafValues>
+        -5.4093867540359497e-01 2.8706225752830505e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 88682 -4.6906545758247375e-03</internalNodes>
+      <leafValues>
+        7.7427899837493896e-01 -1.2386336177587509e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 6054 -2.0415600389242172e-02</internalNodes>
+      <leafValues>
+        4.3818202614784241e-01 -3.0908948183059692e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 139635 8.0481299664825201e-04</internalNodes>
+      <leafValues>
+        -2.4603909254074097e-01 6.3864487409591675e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 24187 4.1706720367074013e-03</internalNodes>
+      <leafValues>
+        -1.6254369914531708e-01 7.7066904306411743e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 131207 4.3117030872963369e-04</internalNodes>
+      <leafValues>
+        -2.1898044645786285e-01 5.3592664003372192e-01</leafValues></_></weakClassifiers></stage3>
+</opencv_storage>

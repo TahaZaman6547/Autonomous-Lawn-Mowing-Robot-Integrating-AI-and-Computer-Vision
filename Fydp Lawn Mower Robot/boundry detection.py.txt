@@ -1,0 +1,32 @@
+import cv2
+
+# Start the camera
+cap = cv2.VideoCapture(0)  # 0 is the default camera
+
+while True:
+    ret, frame = cap.read()
+    if not ret:
+        break
+
+    # Convert image to grayscale
+    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+
+    # Threshold the grayscale to detect white color
+    _, thresholded = cv2.threshold(gray, 200, 255, cv2.THRESH_BINARY)
+
+    # Count white pixels
+    white_pixel_count = cv2.countNonZero(thresholded)
+
+    # Display the processed frame
+    cv2.imshow("White Line Detection", thresholded)
+
+    # If white pixels exceed a limit, stop robot
+    if white_pixel_count > 1000:
+        print("White line detected — STOP ROBOT")
+        # Code to stop the robot here
+
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+cap.release()
+cv2.destroyAllWindows()

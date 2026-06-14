@@ -1,0 +1,1120 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<plantdetector type_id="opencv-haar-classifier">
+  <size>
+    32 24</size>
+  <stages>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  7 4 18 20 -1.</_>
+                <_>
+                  7 14 18 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.3331443965435028</threshold>
+            <left_val>-0.9145299792289734</left_val>
+            <right_val>0.9469087719917297</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 6 6 12 -1.</_>
+                <_>
+                  16 6 6 6 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.0414529889822006</threshold>
+            <left_val>0.4454621076583862</left_val>
+            <right_val>-0.7995802760124207</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  14 9 12 1 -1.</_>
+                <_>
+                  14 9 6 1 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.0225906204432249</threshold>
+            <left_val>0.8657507896423340</left_val>
+            <right_val>-0.6242629289627075</right_val></_></_></trees>
+      <stage_threshold>-1.0933309793472290</stage_threshold>
+      <parent>-1</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  6 4 20 20 -1.</_>
+                <_>
+                  6 14 20 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.3758152127265930</threshold>
+            <left_val>-0.8823528885841370</left_val>
+            <right_val>0.7031291127204895</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  9 10 18 14 -1.</_>
+                <_>
+                  18 10 9 7 2.</_>
+                <_>
+                  9 17 9 7 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0223997104912996</threshold>
+            <left_val>0.1945205032825470</left_val>
+            <right_val>-0.5430040955543518</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 9 6 8 -1.</_>
+                <_>
+                  16 9 3 8 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.0421296581625938</threshold>
+            <left_val>0.6488149762153626</left_val>
+            <right_val>-0.6154711842536926</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 2 3 10 -1.</_>
+                <_>
+                  16 7 3 5 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-3.7550420965999365e-003</threshold>
+            <left_val>-0.6849712133407593</left_val>
+            <right_val>0.4335463047027588</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  2 10 24 14 -1.</_>
+                <_>
+                  2 10 12 7 2.</_>
+                <_>
+                  14 17 12 7 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-0.0130870603024960</threshold>
+            <left_val>-0.8616613149642944</left_val>
+            <right_val>0.3882805109024048</right_val></_></_></trees>
+      <stage_threshold>-1.0732330083847046</stage_threshold>
+      <parent>0</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  4 4 23 20 -1.</_>
+                <_>
+                  4 14 23 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.4710853099822998</threshold>
+            <left_val>-0.7424247860908508</left_val>
+            <right_val>1.0000059604644775</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  24 6 2 16 -1.</_>
+                <_>
+                  24 6 2 8 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.0526263900101185</threshold>
+            <left_val>0.7480413913726807</left_val>
+            <right_val>-0.2546313107013702</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  7 7 16 1 -1.</_>
+                <_>
+                  7 7 8 1 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.0293483491986990</threshold>
+            <left_val>0.8157737255096436</left_val>
+            <right_val>-0.7679784297943115</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  14 21 4 1 -1.</_>
+                <_>
+                  15 21 2 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>2.0518670498859137e-004</threshold>
+            <left_val>0.4965190887451172</left_val>
+            <right_val>-0.9392812848091126</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 6 14 4 -1.</_>
+                <_>
+                  16 6 7 4 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.0937716662883759</threshold>
+            <left_val>0.7342329025268555</left_val>
+            <right_val>-0.7238733768463135</right_val></_></_></trees>
+      <stage_threshold>-0.9897161126136780</stage_threshold>
+      <parent>1</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  3 4 24 20 -1.</_>
+                <_>
+                  3 14 24 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.4375560879707336</threshold>
+            <left_val>-0.8965517878532410</left_val>
+            <right_val>0.9122865796089172</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  5 4 22 20 -1.</_>
+                <_>
+                  5 14 22 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.4435251951217651</threshold>
+            <left_val>-0.5074093937873840</left_val>
+            <right_val>0.8843305706977844</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  1 10 5 10 -1.</_>
+                <_>
+                  1 15 5 5 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0202499106526375</threshold>
+            <left_val>-0.8249142765998840</left_val>
+            <right_val>0.6380469799041748</right_val></_></_></trees>
+      <stage_threshold>-0.7659142017364502</stage_threshold>
+      <parent>2</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  3 0 24 2 -1.</_>
+                <_>
+                  3 1 24 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.8217749893665314e-003</threshold>
+            <left_val>0.6033058762550354</left_val>
+            <right_val>-0.6697289943695068</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  28 19 4 4 -1.</_>
+                <_>
+                  28 21 4 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.1604479514062405e-003</threshold>
+            <left_val>0.5576310753822327</left_val>
+            <right_val>-0.2808628082275391</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 19 4 4 -1.</_>
+                <_>
+                  0 21 4 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-7.4056559242308140e-004</threshold>
+            <left_val>0.6082249879837036</left_val>
+            <right_val>-0.5135176777839661</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 0 2 16 -1.</_>
+                <_>
+                  16 0 1 16 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-9.4664264470338821e-003</threshold>
+            <left_val>-1.</left_val>
+            <right_val>0.0655535534024239</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 0 16 2 -1.</_>
+                <_>
+                  16 0 16 1 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-4.1091870516538620e-003</threshold>
+            <left_val>0.6093454957008362</left_val>
+            <right_val>-0.6420903801918030</right_val></_></_></trees>
+      <stage_threshold>-0.7892103791236877</stage_threshold>
+      <parent>3</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 2 8 2 -1.</_>
+                <_>
+                  4 2 4 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.9270230550318956e-003</threshold>
+            <left_val>0.7291666269302368</left_val>
+            <right_val>-0.5223907828330994</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  29 10 3 12 -1.</_>
+                <_>
+                  29 14 3 4 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>6.5515032038092613e-003</threshold>
+            <left_val>-0.6423857808113098</left_val>
+            <right_val>0.4243781864643097</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 16 14 8 -1.</_>
+                <_>
+                  0 16 7 4 2.</_>
+                <_>
+                  7 20 7 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.3301509898155928e-003</threshold>
+            <left_val>-0.6407439112663269</left_val>
+            <right_val>0.5084816217422485</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  6 0 22 8 -1.</_>
+                <_>
+                  6 2 22 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-7.7978260815143585e-003</threshold>
+            <left_val>0.6166971921920776</left_val>
+            <right_val>-0.4954172074794769</right_val></_></_></trees>
+      <stage_threshold>-1.1517119407653809</stage_threshold>
+      <parent>4</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  12 2 20 2 -1.</_>
+                <_>
+                  12 2 10 2 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.1245094984769821</threshold>
+            <left_val>1.</left_val>
+            <right_val>-0.2707192003726959</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  13 0 18 9 -1.</_>
+                <_>
+                  13 0 9 9 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0128015503287315</threshold>
+            <left_val>0.2380551993846893</left_val>
+            <right_val>-0.5641248226165772</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 23 18 1 -1.</_>
+                <_>
+                  9 23 9 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>4.7576799988746643e-003</threshold>
+            <left_val>-0.4155347049236298</left_val>
+            <right_val>0.7030513286590576</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  15 0 16 10 -1.</_>
+                <_>
+                  15 0 8 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-0.0187226291745901</threshold>
+            <left_val>0.3534097969532013</left_val>
+            <right_val>-0.2279555052518845</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  1 0 18 1 -1.</_>
+                <_>
+                  10 0 9 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-2.0679499721154571e-004</threshold>
+            <left_val>0.4296304881572723</left_val>
+            <right_val>-0.8690302968025208</right_val></_></_></trees>
+      <stage_threshold>-0.9638192057609558</stage_threshold>
+      <parent>5</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 2 14 8 -1.</_>
+                <_>
+                  16 2 7 8 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-0.2307744026184082</threshold>
+            <left_val>0.6199998259544373</left_val>
+            <right_val>-0.4769257009029388</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  23 17 9 6 -1.</_>
+                <_>
+                  23 20 9 3 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0110588995739818</threshold>
+            <left_val>0.1772813946008682</left_val>
+            <right_val>-0.8885474205017090</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 15 6 8 -1.</_>
+                <_>
+                  0 15 3 4 2.</_>
+                <_>
+                  3 19 3 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.1768949916586280e-003</threshold>
+            <left_val>-0.5274468064308167</left_val>
+            <right_val>0.4827429056167603</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  11 17 16 6 -1.</_>
+                <_>
+                  19 17 8 3 2.</_>
+                <_>
+                  11 20 8 3 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>6.2915082089602947e-003</threshold>
+            <left_val>0.1878404021263123</left_val>
+            <right_val>-0.5973047018051148</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  6 17 14 6 -1.</_>
+                <_>
+                  6 17 7 3 2.</_>
+                <_>
+                  13 20 7 3 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-3.3501049038022757e-003</threshold>
+            <left_val>-0.8701410889625549</left_val>
+            <right_val>0.3170149922370911</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  10 21 20 3 -1.</_>
+                <_>
+                  10 21 10 3 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-0.0240260995924473</threshold>
+            <left_val>0.7915474772453308</left_val>
+            <right_val>-0.2982239127159119</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  2 0 24 2 -1.</_>
+                <_>
+                  14 0 12 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-4.8100431449711323e-003</threshold>
+            <left_val>0.5076730251312256</left_val>
+            <right_val>-0.6528679728507996</right_val></_></_></trees>
+      <stage_threshold>-0.3533683121204376</stage_threshold>
+      <parent>6</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  2 8 24 4 -1.</_>
+                <_>
+                  2 10 24 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>5.4380889050662518e-003</threshold>
+            <left_val>0.4492757022380829</left_val>
+            <right_val>-0.6739171743392944</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  27 17 2 4 -1.</_>
+                <_>
+                  26 18 2 2 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>1.0295159881934524e-003</threshold>
+            <left_val>0.1728191971778870</left_val>
+            <right_val>-0.8064913153648377</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  5 17 4 2 -1.</_>
+                <_>
+                  6 18 2 2 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>8.9222611859440804e-004</threshold>
+            <left_val>0.3188945055007935</left_val>
+            <right_val>-0.8911095261573792</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  5 13 23 2 -1.</_>
+                <_>
+                  5 14 23 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.2809550389647484e-003</threshold>
+            <left_val>0.8372935056686401</left_val>
+            <right_val>-0.2886992990970612</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  12 18 2 6 -1.</_>
+                <_>
+                  12 18 1 3 2.</_>
+                <_>
+                  13 21 1 3 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>4.6324459253810346e-004</threshold>
+            <left_val>0.2734493017196655</left_val>
+            <right_val>-1.0000009536743164</right_val></_></_></trees>
+      <stage_threshold>-0.2842645943164825</stage_threshold>
+      <parent>7</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  14 21 1 2 -1.</_>
+                <_>
+                  14 21 1 1 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>5.3509120334638283e-005</threshold>
+            <left_val>-0.5213673710823059</left_val>
+            <right_val>0.5398262739181519</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  9 9 23 15 -1.</_>
+                <_>
+                  9 14 23 5 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.1791568994522095</threshold>
+            <left_val>-0.3805780112743378</left_val>
+            <right_val>0.3689219057559967</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  11 0 8 16 -1.</_>
+                <_>
+                  11 0 4 8 2.</_>
+                <_>
+                  15 8 4 8 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0157075691968203</threshold>
+            <left_val>0.2685137987136841</left_val>
+            <right_val>-0.8663954734802246</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  17 5 2 2 -1.</_>
+                <_>
+                  18 5 1 1 2.</_>
+                <_>
+                  17 6 1 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-5.3505488904193044e-004</threshold>
+            <left_val>0.8224167227745056</left_val>
+            <right_val>-0.1120740026235580</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  4 13 24 4 -1.</_>
+                <_>
+                  4 15 24 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>3.6490280181169510e-003</threshold>
+            <left_val>0.9430059194564819</left_val>
+            <right_val>-0.2581286132335663</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  20 7 12 8 -1.</_>
+                <_>
+                  26 7 6 4 2.</_>
+                <_>
+                  20 11 6 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-3.7757290992885828e-003</threshold>
+            <left_val>0.4665955901145935</left_val>
+            <right_val>-0.1811887025833130</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  6 1 7 9 -1.</_>
+                <_>
+                  6 4 7 3 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.2470229994505644e-003</threshold>
+            <left_val>0.3998278975486755</left_val>
+            <right_val>-0.6327134966850281</right_val></_></_></trees>
+      <stage_threshold>-0.7849950194358826</stage_threshold>
+      <parent>8</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 7 9 4 -1.</_>
+                <_>
+                  0 9 9 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>4.5072828652337193e-004</threshold>
+            <left_val>0.4634146988391876</left_val>
+            <right_val>-0.5327134728431702</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  7 0 18 4 -1.</_>
+                <_>
+                  16 0 9 2 2.</_>
+                <_>
+                  7 2 9 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.6520830104127526e-003</threshold>
+            <left_val>-0.4617081880569458</left_val>
+            <right_val>0.6418114900588989</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  6 23 20 1 -1.</_>
+                <_>
+                  11 23 10 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>6.0412491438910365e-004</threshold>
+            <left_val>-0.4754841923713684</left_val>
+            <right_val>0.5484527945518494</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  30 12 2 3 -1.</_>
+                <_>
+                  30 12 1 3 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-7.5143110007047653e-004</threshold>
+            <left_val>0.5600124001502991</left_val>
+            <right_val>-0.2372687011957169</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 12 2 1 -1.</_>
+                <_>
+                  1 12 1 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-4.9231261073146015e-005</threshold>
+            <left_val>0.5685433149337769</left_val>
+            <right_val>-0.4384633004665375</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  31 5 1 9 -1.</_>
+                <_>
+                  31 8 1 3 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-2.7452860958874226e-003</threshold>
+            <left_val>0.3277525901794434</left_val>
+            <right_val>-0.2542442977428436</right_val></_></_></trees>
+      <stage_threshold>-1.0206040143966675</stage_threshold>
+      <parent>9</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 9 3 8 -1.</_>
+                <_>
+                  0 13 3 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0137764401733875</threshold>
+            <left_val>-0.5869563817977905</left_val>
+            <right_val>0.3913063108921051</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 17 2 4 -1.</_>
+                <_>
+                  16 17 1 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-3.9914168883115053e-004</threshold>
+            <left_val>0.5406495928764343</left_val>
+            <right_val>-0.2179811000823975</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  15 17 4 2 -1.</_>
+                <_>
+                  16 18 2 2 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>1.3789370132144541e-004</threshold>
+            <left_val>-0.4737052917480469</left_val>
+            <right_val>0.4835936129093170</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  5 11 22 6 -1.</_>
+                <_>
+                  5 13 22 2 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-0.0777188464999199</threshold>
+            <left_val>0.8176664113998413</left_val>
+            <right_val>-0.3161379098892212</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  8 17 4 2 -1.</_>
+                <_>
+                  10 17 2 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.2756569776684046e-004</threshold>
+            <left_val>-0.3035983145236969</left_val>
+            <right_val>0.6510704159736633</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 2 16 8 -1.</_>
+                <_>
+                  16 2 8 8 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.3364530168473721e-003</threshold>
+            <left_val>0.1191440001130104</left_val>
+            <right_val>-0.4677090048789978</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 2 16 8 -1.</_>
+                <_>
+                  8 2 8 8 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-3.9126090705394745e-003</threshold>
+            <left_val>0.3017640113830566</left_val>
+            <right_val>-0.7854564189910889</right_val></_></_></trees>
+      <stage_threshold>-1.1070250272750854</stage_threshold>
+      <parent>10</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  16 3 1 9 -1.</_>
+                <_>
+                  13 6 1 3 3.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-2.1896490361541510e-003</threshold>
+            <left_val>-0.6857141256332398</left_val>
+            <right_val>0.3000012934207916</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  13 8 10 3 -1.</_>
+                <_>
+                  13 9 10 1 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>1.3140890514478087e-003</threshold>
+            <left_val>-0.2202039957046509</left_val>
+            <right_val>0.3990550935268402</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  3 14 4 1 -1.</_>
+                <_>
+                  3 14 2 1 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-1.2140020262449980e-003</threshold>
+            <left_val>-0.6061586141586304</left_val>
+            <right_val>0.3731563091278076</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  19 18 3 2 -1.</_>
+                <_>
+                  20 19 1 2 3.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>6.7994941491633654e-004</threshold>
+            <left_val>0.1687842011451721</left_val>
+            <right_val>-0.5117893218994141</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  7 9 6 4 -1.</_>
+                <_>
+                  7 11 6 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.3370659435167909e-003</threshold>
+            <left_val>0.6645147204399109</left_val>
+            <right_val>-0.3426539003849030</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  18 16 4 1 -1.</_>
+                <_>
+                  18 16 2 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>4.3330850894562900e-004</threshold>
+            <left_val>0.1167771965265274</left_val>
+            <right_val>-0.6658235788345337</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  4 0 6 1 -1.</_>
+                <_>
+                  6 2 2 1 3.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-3.2642789301462471e-004</threshold>
+            <left_val>0.3761149942874908</left_val>
+            <right_val>-0.6311079859733582</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  18 23 3 1 -1.</_>
+                <_>
+                  19 23 1 1 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>2.8148278943262994e-004</threshold>
+            <left_val>0.1184689998626709</left_val>
+            <right_val>-0.6686090826988220</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  6 17 3 3 -1.</_>
+                <_>
+                  7 18 1 3 3.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>8.4608042379841208e-004</threshold>
+            <left_val>0.2034619003534317</left_val>
+            <right_val>-0.9315251111984253</right_val></_></_></trees>
+      <stage_threshold>-0.8990314006805420</stage_threshold>
+      <parent>11</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  12 11 4 13 -1.</_>
+                <_>
+                  14 11 2 13 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>3.1054380815476179e-003</threshold>
+            <left_val>-0.3655175864696503</left_val>
+            <right_val>0.6235331892967224</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  27 1 4 2 -1.</_>
+                <_>
+                  29 1 2 1 2.</_>
+                <_>
+                  27 2 2 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>2.2832160175312310e-004</threshold>
+            <left_val>-0.1070104017853737</left_val>
+            <right_val>0.3241837024688721</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 3 7 20 -1.</_>
+                <_>
+                  0 13 7 10 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.1060246974229813</threshold>
+            <left_val>-0.6034290790557861</left_val>
+            <right_val>0.3248702883720398</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  27 0 2 8 -1.</_>
+                <_>
+                  25 2 2 4 2.</_></rects>
+              <tilted>1</tilted></feature>
+            <threshold>-2.9480920638889074e-003</threshold>
+            <left_val>0.3297558128833771</left_val>
+            <right_val>-0.3041527867317200</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 15 20 9 -1.</_>
+                <_>
+                  5 15 10 9 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0180444791913033</threshold>
+            <left_val>-0.2247100025415421</left_val>
+            <right_val>0.8469945192337036</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  30 11 2 6 -1.</_>
+                <_>
+                  30 11 1 6 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-5.9248221805319190e-004</threshold>
+            <left_val>0.6474022865295410</left_val>
+            <right_val>-0.4430969953536987</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  1 10 26 10 -1.</_>
+                <_>
+                  1 10 13 5 2.</_>
+                <_>
+                  14 15 13 5 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-0.0134523604065180</threshold>
+            <left_val>-0.8793910145759583</left_val>
+            <right_val>0.3067303895950317</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  4 15 24 4 -1.</_>
+                <_>
+                  4 16 24 2 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.9880780018866062e-003</threshold>
+            <left_val>0.6989458799362183</left_val>
+            <right_val>-0.3605512082576752</right_val></_></_></trees>
+      <stage_threshold>-0.7422441840171814</stage_threshold>
+      <parent>12</parent>
+      <next>-1</next></_>
+    <_>
+      <trees>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 16 19 8 -1.</_>
+                <_>
+                  0 20 19 4 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>0.0164439901709557</threshold>
+            <left_val>0.2848488986492157</left_val>
+            <right_val>-0.7230811715126038</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  0 20 32 1 -1.</_>
+                <_>
+                  8 20 16 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>-1.6074189916253090e-003</threshold>
+            <left_val>0.7130643129348755</left_val>
+            <right_val>-0.3605130016803742</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  11 19 6 2 -1.</_>
+                <_>
+                  13 19 2 2 3.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>7.4123521335422993e-004</threshold>
+            <left_val>0.2256706953048706</left_val>
+            <right_val>-0.9741902947425842</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  25 6 6 2 -1.</_>
+                <_>
+                  28 6 3 1 2.</_>
+                <_>
+                  25 7 3 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>6.9503940176218748e-004</threshold>
+            <left_val>-0.2536357045173645</left_val>
+            <right_val>0.4002416133880615</right_val></_></_>
+        <_>
+          <_>
+            <feature>
+              <rects>
+                <_>
+                  1 6 6 2 -1.</_>
+                <_>
+                  1 6 3 1 2.</_>
+                <_>
+                  4 7 3 1 2.</_></rects>
+              <tilted>0</tilted></feature>
+            <threshold>7.2766607627272606e-004</threshold>
+            <left_val>-0.3348830044269562</left_val>
+            <right_val>0.6665859818458557</right_val></_></_></trees>
+      <stage_threshold>-0.4449732899665833</stage_threshold>
+      <parent>13</parent>
+      <next>-1</next></_></stages></plantdetector>
+</opencv_storage>

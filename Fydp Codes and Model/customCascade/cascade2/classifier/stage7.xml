@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<opencv_storage>
+<stage7>
+  <maxWeakCount>10</maxWeakCount>
+  <stageThreshold>-7.9758369922637939e-01</stageThreshold>
+  <weakClassifiers>
+    <_>
+      <internalNodes>
+        0 -1 106896 -2.8658378869295120e-03</internalNodes>
+      <leafValues>
+        3.6274510622024536e-01 -3.7755101919174194e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 24183 -2.8240312822163105e-03</internalNodes>
+      <leafValues>
+        2.9584452509880066e-01 -3.5818168520927429e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 12818 -2.4551232345402241e-03</internalNodes>
+      <leafValues>
+        -6.6470068693161011e-01 1.6532510519027710e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 119022 1.2448469642549753e-03</internalNodes>
+      <leafValues>
+        -1.9024768471717834e-01 5.7958155870437622e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 151184 4.4999006204307079e-03</internalNodes>
+      <leafValues>
+        -2.4471051990985870e-01 4.5143121480941772e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 132980 3.5127927549183369e-03</internalNodes>
+      <leafValues>
+        -2.1461346745491028e-01 5.1610630750656128e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 96257 2.4124381598085165e-03</internalNodes>
+      <leafValues>
+        -1.9592954218387604e-01 5.3134578466415405e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 20147 -7.2974786162376404e-03</internalNodes>
+      <leafValues>
+        3.6164715886116028e-01 -3.5958722233772278e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 136485 -7.4406649218872190e-04</internalNodes>
+      <leafValues>
+        5.6991958618164063e-01 -2.1392637491226196e-01</leafValues></_>
+    <_>
+      <internalNodes>
+        0 -1 41486 -5.8127485681325197e-04</internalNodes>
+      <leafValues>
+        6.5060955286026001e-01 -1.8342190980911255e-01</leafValues></_></weakClassifiers></stage7>
+</opencv_storage>

@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\raw_splash.png.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\raw\\splash.png"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\layout_main.xml.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\layout\\main.xml"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\raw_menuicon3.png.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\raw\\menuicon3.png"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\raw_close.png.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\raw\\close.png"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\raw_index.html.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\raw\\index.html"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\raw_bg.jpg.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\raw\\bg.jpg"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\drawable-xhdpi_app_iconx2.png.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\drawable-xhdpi\\app_iconx2.png"
+    },
+    {
+        "merged": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\res\\merged\\release\\drawable-xhdpi_default_image.png.flat",
+        "source": "D:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\src\\main\\res\\drawable-xhdpi\\default_image.png"
+    }
+]

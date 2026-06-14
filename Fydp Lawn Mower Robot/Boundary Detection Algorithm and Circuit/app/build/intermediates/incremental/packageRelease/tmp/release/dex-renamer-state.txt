@@ -1,0 +1,4 @@
+#Sun Sep 01 15:14:58 PKT 2024
+base.0=D\:\\Work\\WiFi-controlled-Grass-cutting-robot\\app\\androidapp\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\out
+path.0=classes.dex
+renamed.0=classes.dex
