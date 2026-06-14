@@ -76,7 +76,7 @@ It combines perception, decision-making, and control systems to deliver a scalab
 
 ---
 
-## 🚀 Engineering Significance (NIV 858 Alignment)
+## 🚀 Engineering Significance
 
 This project demonstrates strong capability in:
 
