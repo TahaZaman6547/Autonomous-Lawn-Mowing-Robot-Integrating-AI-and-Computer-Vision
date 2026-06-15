@@ -79,19 +79,19 @@ The project demonstrates a complete end-to-end robotics pipeline including:
 # 🏗️ System Architecture
 
 Camera Input
-      ↓
+↓
 Computer Vision Pipeline (OpenCV)
-      ↓
+↓
 HSV Segmentation + ROI Analysis
-      ↓
+↓
 Obstacle Detection (Haar Cascade)
-      ↓
+↓
 Navigation Decision Engine
-      ↓
+↓
 ESP8266 Control Unit
-      ↓
+↓
 Motor Driver System
-      ↓
+↓
 Autonomous Movement
 
 ---
@@ -118,7 +118,6 @@ Autonomous Movement
 
 # 📂 *Project Structure*
 
-
 Autonomous-Lawn-Mowing-Robot/
 │
 ├── docs/
@@ -142,7 +141,6 @@ Autonomous-Lawn-Mowing-Robot/
 ├── images/
 ├── videos/
 └── README.md
-
 ---
 
 # 📊 *Performance Evaluation (Outdoor Testing)*
